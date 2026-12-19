@@ -72,6 +72,10 @@ Conicle is a Thai education-technology company founded in 2014 and headquartered
 
 Everything profiled for Conicle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conicle/](https://apis.io/providers/conicle/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Conicle API](https://apis.io/apis/conicle/conicle-api/) — Conicle provides a corporate learning platform but does not expose a public developer API.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -87,15 +91,18 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://conicle.com)
+- [Documentation](https://developers.conicle.com/)
 - [Pricing](https://conicle.com/verse/subscription)
 - [Sign up](https://conicle.com/business/request-demo)
 - [Support](https://conicle.com/business/contact-us)
 - [Blog](https://conicle.com/business/community/blogs)
+- [Terms of service](https://conicle.com/verse/term/terms-conditions)
 - [Privacy policy](https://conicle.com/business/privacy-policy)
+- [GitHub](https://github.com/conicle)
 
 ## API Evangelist rating
 
-**Kin Score 13.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -104,7 +111,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 34.2 |
+| Access clarity | 31.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -129,8 +136,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Education & Research
+**Regulatory alignment 3.9** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/conicle/](https://apis.io/providers/conicle/).
 
